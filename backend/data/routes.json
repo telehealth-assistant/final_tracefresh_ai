@@ -69,8 +69,8 @@
       "deviationEventCount": 3
     },
     "gpsQuality": {
-      "pointsReceived": 643,
-      "validPoints": 627,
+      "pointsReceived": 644,
+      "validPoints": 628,
       "rejectedPoints": 16,
       "averageAccuracyMeters": 5.2,
       "longestGapSeconds": 35,
@@ -2347,6 +2347,15 @@
       },
       {
         "timestamp": "2026-11-17T12:52:29.607297+00:00",
+        "latitude": 12.58221,
+        "longitude": 78.42003,
+        "speedKmh": 62.0,
+        "accuracyM": 4.0,
+        "nodeId": "TF-NODE-01",
+        "source": "demo_replay"
+      },
+      {
+        "timestamp": "2026-12-25T11:57:59.794214+00:00",
         "latitude": 12.58221,
         "longitude": 78.42003,
         "speedKmh": 62.0,

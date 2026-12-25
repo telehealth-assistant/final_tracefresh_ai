@@ -142,8 +142,8 @@
     "passportVersion": "1.0",
     "qrId": "QR-TF-APL-2026-001",
     "publicToken": "TR-VER-89A7B3E1F4C2D0E5",
-    "issuedAt": "2026-12-24T17:44:59.804168+00:00",
-    "lastUpdated": "2026-12-24T17:44:59.804168+00:00",
+    "issuedAt": "2026-12-25T11:51:07.843362+00:00",
+    "lastUpdated": "2026-12-25T11:51:07.843362+00:00",
     "product": {
       "name": "Premium Apple",
       "commodity": "APPLE",
@@ -182,12 +182,12 @@
       "sensorQualityScore": 65
     },
     "inspection": {
-      "inspectionCount": 908,
+      "inspectionCount": 911,
       "latestVisualStatus": "VERIFIED_FRESH",
       "visualRiskScore": 5,
       "detectedAnomalies": [],
       "imageQualityScore": 95,
-      "lastInspectedAt": "2026-11-23T11:39:38.024327+00:00"
+      "lastInspectedAt": "2026-12-25T10:37:06.915113+00:00"
     },
     "condition": {
       "status": "ATTENTION_REQUIRED",
@@ -202,8 +202,8 @@
       "verified": true,
       "verificationStatus": "ACTIVE",
       "issuer": "TraceFresh-AI Trust Protocol",
-      "lastVerifiedAt": "2026-12-24T17:44:59.804168+00:00"
+      "lastVerifiedAt": "2026-12-25T11:51:07.843362+00:00"
     },
-    "passportHash": "sha256:76f7f24d29323e3c8580789c4f913edce2d30217ef3b601ae4f3bd8ff9251210"
+    "passportHash": "sha256:98c152dfbc2bedcb77f2b9c4704077a5b25a1eafdaa93da1fa0428e4985924f4"
   }
 ]
