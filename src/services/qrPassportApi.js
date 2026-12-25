@@ -1,4 +1,4 @@
-const API_BASE_URL = "http://127.0.0.1:5000/api";
+import { API_BASE_URL } from "../config/appConfig";
 
 export const createQrIdentity = async (batchId, containerId = null, forceNew = false) => {
   try {
